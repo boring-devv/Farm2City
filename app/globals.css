@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FFF9ED;
+}
+
+body {
+  background-color: var(--bg);
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-freshGreen px-5 py-2.5 text-sm font-medium text-white shadow-soft transition-transform transition-colors hover:bg-freshGreen/90 active:scale-95;
+}
+
+.card-surface {
+  @apply rounded-2xl bg-white/90 shadow-soft border border-milletGrey/60;
+}
